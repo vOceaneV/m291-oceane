@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="HappyPAL, ma bibliothèque virtuelle : livres lus, pile à lire et liste d'envies.">
+<title>HappyPAL — Ma bibliothèque virtuelle</title>
+<style>
+:root{
+  color-scheme:light dark;
+  --paper:#f5e9d3;
+  --paper-2:#efdfc3;
+  --surface:#fff8ea;
+  --ink:#3b2a1e;
+  --muted:#7d6450;
+  --line:#d9c3a0;
+  --terracotta:#b8532f;
+  --olive:#6b7a3a;
+  --ochre:#c98a1b;
+  --on-color:#fff6e6;
+  --font-title:"Hoefler Text","Baskerville Old Face",Baskerville,Georgia,serif;
+  --font-body:"Avenir Next",Avenir,"Trebuchet MS",system-ui,sans-serif;
+  --radius:1.25rem;
+  --tile:clamp(7.5rem,36vw,9.75rem);
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--paper:#2a1d15;--paper-2:#33241a;--surface:#3a2a1f;--ink:#f3e4cb;--muted:#c0a688;--line:#5a4331;--terracotta:#c9643f;--olive:#7f8f48;--ochre:#d29a2c}
+}
+:root[data-theme="dark"]{--paper:#2a1d15;--paper-2:#33241a;--surface:#3a2a1f;--ink:#f3e4cb;--muted:#c0a688;--line:#5a4331;--terracotta:#c9643f;--olive:#7f8f48;--ochre:#d29a2c}
+
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;color:var(--ink);font-family:var(--font-body);line-height:1.5;min-height:100vh;
+  background:
+    radial-gradient(circle at 15% 0%,var(--paper-2) 0,transparent 45%),
+    radial-gradient(circle at 100% 100%,var(--paper-2) 0,transparent 40%),
+    var(--paper);
+}
+.page{max-width:30rem;margin-inline:auto;padding:1.25rem 1.1rem 2.5rem}
+
+/* En-tête */
+.masthead{text-align:center}
+.masthead__icon{width:2.6rem;height:2.6rem;color:var(--olive);margin-bottom:.1rem}
+.masthead__title{margin:0;font:700 clamp(2.4rem,11vw,3.2rem)/1 var(--font-title);letter-spacing:.01em}
+.masthead__title span{color:var(--terracotta)}
+.masthead__tagline{margin:.35rem 0 0;color:var(--muted);font-size:.95rem}
+.masthead__tagline::before,.masthead__tagline::after{content:"✿";margin-inline:.55rem;color:var(--ochre);font-size:.8rem}
+
+/* Recherche */
+.search{margin-top:1.4rem}
+.search__row{display:flex;align-items:center;gap:.4rem;padding:.3rem .3rem .3rem 1.1rem;background:var(--surface);border:2px solid var(--line);border-radius:999px;box-shadow:0 3px 0 var(--line);transition:border-color .2s}
+.search__row:focus-within{border-color:var(--terracotta)}
+.search__field{flex:1;min-width:0;border:0;background:transparent;color:inherit;font:1rem var(--font-body);padding:.5rem 0}
+.search__field::placeholder{color:var(--muted)}
+.search__field:focus{outline:none}
+.search__submit{display:grid;place-items:center;width:2.7rem;height:2.7rem;border:0;border-radius:50%;background:var(--terracotta);color:var(--on-color);cursor:pointer;transition:transform .15s,filter .2s}
+.search__submit:hover{filter:brightness(1.1);transform:rotate(-8deg)}
+.search__submit:focus-visible{outline:3px solid var(--ochre);outline-offset:2px}
+.search__submit svg{width:1.25rem;height:1.25rem}
+
+.advanced{margin-top:.7rem}
+.advanced summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.4rem;padding:.3rem .8rem;border-radius:999px;background:color-mix(in srgb,var(--olive) 16%,transparent);color:var(--olive);font-weight:700;font-size:.85rem}
+.advanced summary::-webkit-details-marker{display:none}
+.advanced summary::after{content:"▾";transition:transform .2s}
+.advanced[open] summary::after{transform:rotate(180deg)}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.7rem 0 0;padding:1rem;border:2px dashed var(--line);border-radius:var(--radius);background:var(--surface)}
+.filters label{display:grid;gap:.25rem;font-size:.78rem;font-weight:700;color:var(--muted)}
+.filters :is(input,select){min-width:0;padding:.55rem .65rem;border:2px solid var(--line);border-radius:.7rem;background:var(--paper);color:var(--ink);font:.95rem var(--font-body)}
+.filters :is(input,select):focus-visible{outline:none;border-color:var(--terracotta)}
+
+/* Collections */
+.collections{margin-top:1.6rem}
+.collections__title{margin:0 0 .9rem;text-align:center;font:italic 700 1.15rem var(--font-title);color:var(--muted)}
+.collections__list{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin:0;padding:0;list-style:none}
+
+.tile{
+  position:relative;display:flex;flex-direction:column;justify-content:space-between;
+  width:var(--tile);aspect-ratio:1;padding:.8rem .85rem;
+  border-radius:var(--radius);background:var(--tone);color:var(--on-color);text-decoration:none;
+  box-shadow:0 5px 0 color-mix(in srgb,var(--tone) 60%,black);
+  transition:transform .15s,box-shadow .15s;
+}
+.tile::before{content:"";position:absolute;inset:.4rem;border:1.5px dashed color-mix(in srgb,var(--on-color) 55%,transparent);border-radius:calc(var(--radius) - .4rem);pointer-events:none}
+.tile:hover{transform:translateY(-3px);box-shadow:0 8px 0 color-mix(in srgb,var(--tone) 60%,black)}
+.tile:active{transform:translateY(3px);box-shadow:0 2px 0 color-mix(in srgb,var(--tone) 60%,black)}
+.tile:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.tile__emoji{font-size:1.7rem;line-height:1}
+.tile__name{font:700 1.2rem/1.05 var(--font-title)}
+.tile__meta{display:flex;justify-content:space-between;align-items:baseline;font-size:.72rem;opacity:.92}
+.tile__count{font:700 1.25rem var(--font-title)}
+.tile--lib{--tone:var(--terracotta)}
+.tile--pal{--tone:var(--olive)}
+.tile--wish{--tone:var(--ochre)}
+
+
+/* Mes livres (cartes chargées depuis data.json) */
+.livres{margin-top:2rem}
+.livres__title{margin:0 0 .6rem;text-align:center;font:italic 700 1.15rem var(--font-title);color:var(--muted)}
+#etat{margin:0 0 1rem;text-align:center;color:var(--muted);font-size:.9rem}
+#etat:empty{display:none}
+.cartes{display:grid;gap:1rem}
+.carte{display:grid;grid-template-columns:5.5rem 1fr;gap:.9rem;padding:.8rem;background:var(--surface);border:2px solid var(--line);border-radius:var(--radius);box-shadow:0 3px 0 var(--line)}
+.carte__couverture{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:.6rem;background:var(--paper-2);border:1px solid var(--line)}
+.carte__corps{min-width:0;display:flex;flex-direction:column;gap:.15rem}
+.carte__titre{margin:0;font:700 1.1rem/1.15 var(--font-title);overflow-wrap:anywhere}
+.carte__auteur{margin:0;color:var(--muted);font-size:.9rem}
+.carte__infos{display:flex;flex-wrap:wrap;gap:.4rem;margin:.35rem 0}
+.carte__type,.carte__etat{padding:.1rem .6rem;border-radius:999px;font-size:.72rem;font-weight:700;text-transform:capitalize}
+.carte__type{background:color-mix(in srgb,var(--olive) 16%,transparent);color:var(--olive)}
+.carte__etat{background:var(--terracotta);color:var(--on-color)}
+.carte__etat[data-etat="pal"]{background:var(--olive)}
+.carte__etat[data-etat="wishlist"]{background:var(--ochre)}
+.carte__resume{margin:0;font-size:.85rem;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+@media (min-width:48rem){.page{max-width:60rem}.cartes{grid-template-columns:1fr 1fr}}
+
+.visually-hidden{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <svg class="masthead__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21V9"/><path d="M12 9c0-3 1.5-5 4-6 .5 3-1 5.500-4 6Z"/><path d="M12 13c0-3-1.500-5-4-6-.5 3 1 5.500 4 6Z"/><path d="M12 17c0-2.500 1.300-4.200 3.500-5 .400 2.600-1 4.300-3.500 5Z"/></svg>
+    <h1 class="masthead__title">Happy<span>PAL</span></h1>
+    <p class="masthead__tagline">Ma bibliothèque virtuelle</p>
+  </header>
+
+  <main>
+    <search>
+      <form class="search" role="search" action="#" method="get">
+        <div class="search__row">
+          <label class="visually-hidden" for="q">Rechercher un livre par titre ou auteur</label>
+          <input class="search__field" id="q" name="q" type="search" placeholder="Un titre, un auteur…" autocomplete="off">
+          <button class="search__submit" type="submit" aria-label="Lancer la recherche">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+          </button>
+        </div>
+
+        <details class="advanced">
+          <summary>Recherche avancée</summary>
+          <fieldset class="filters">
+            <legend class="visually-hidden">Filtres</legend>
+            <label>État
+              <select name="etat"><option value="">Tous</option><option>Bibliothèque</option><option>PAL</option><option>Wish list</option></select>
+            </label>
+            <label>Type de livre
+              <select name="type"><option value="">Tous</option><option>Roman</option><option>Science-fiction</option><option>Fantasy</option><option>Essai</option><option>BD</option></select>
+            </label>
+            <label>Auteur
+              <input name="auteur" type="text" placeholder="Nom de l'auteur">
+            </label>
+            <label>Sortie à partir du
+              <input name="sortie" type="date">
+            </label>
+          </fieldset>
+        </details>
+      </form>
+    </search>
+
+    <nav class="collections" aria-labelledby="collections-title">
+      <h2 class="collections__title" id="collections-title">Mes étagères</h2>
+      <ul class="collections__list">
+        <li>
+          <a class="tile tile--lib" href="#bibliotheque">
+            <span class="tile__emoji" aria-hidden="true">📖</span>
+            <span class="tile__name">Biblio&shy;thèque</span>
+            <span class="tile__meta">Lus <span class="tile__count">128</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile tile--pal" href="#pal">
+            <span class="tile__emoji" aria-hidden="true">📚</span>
+            <span class="tile__name">PAL</span>
+            <span class="tile__meta">À lire <span class="tile__count">34</span></span>
+          </a>
+        </li>
+        <li>
+          <a class="tile tile--wish" href="#wishlist">
+            <span class="tile__emoji" aria-hidden="true">🧺</span>
+            <span class="tile__name">Wish list</span>
+            <span class="tile__meta">À acheter <span class="tile__count">17</span></span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+    <section class="livres" aria-labelledby="livres-title">
+      <h2 class="livres__title" id="livres-title">Mes livres</h2>
+      <p id="etat" role="status"></p>
+      <div id="liste-cartes" class="cartes"></div>
+    </section>
+  </main>
+
+
+</div>
+<script src="app.js"></script>
+</body>
+</html>
