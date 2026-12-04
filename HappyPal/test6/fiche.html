@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="HappyPAL, ma bibliothèque virtuelle : livres lus, pile à lire et liste d'envies.">
+<title>HappyPAL — Fiche</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="fiche">
+<div class="page">
+  <header class="entete entete--page">
+    <a class="retour" id="retour" href="index.html" aria-label="Retour">←</a>
+    <p class="logo logo--petit">Happy<span>PAL</span></p>
+    <a class="bouton" href="fiche.html">+ Nouvelle fiche</a>
+  </header>
+  <main>
+    <form class="formulaire" id="formulaire">
+      <h1 class="formulaire__titre" id="formulaire-titre">Nouvelle fiche</h1>
+      <p id="etat" role="status"></p>
+      <label class="champ">Titre
+        <input name="titre" type="text" required autocomplete="off">
+      </label>
+      <label class="champ">Auteur·rice
+        <input name="auteur" type="text" required autocomplete="off">
+      </label>
+      <label class="champ">Type de livre
+        <input name="type" type="text" list="types" placeholder="roman, manga…" autocomplete="off">
+        <datalist id="types"></datalist>
+      </label>
+      <label class="champ">État
+        <select name="etat">
+          <option value="bibliotheque">Bibliothèque · Lus</option>
+          <option value="pal">PAL · À lire</option>
+          <option value="wishlist">Wish list · À acheter</option>
+        </select>
+      </label>
+      <label class="champ">Couverture (chemin de l'image, facultatif)
+        <input name="couverture" type="text" placeholder="images/mon-livre.jpg" autocomplete="off">
+      </label>
+      <label class="champ">Résumé
+        <textarea name="resume"></textarea>
+      </label>
+      <button class="bouton bouton--plein bouton--bloc" type="submit">Enregistrer la fiche</button>
+      <p class="formulaire__note">Les fiches ajoutées ou modifiées restent privées : elles sont gardées dans ce navigateur seulement.</p>
+    </form>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

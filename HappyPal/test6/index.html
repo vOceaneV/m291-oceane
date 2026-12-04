@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="HappyPAL, ma bibliothèque virtuelle : livres lus, pile à lire et liste d'envies.">
+<title>HappyPAL — Ma bibliothèque virtuelle</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="accueil">
+<div class="page">
+  <header class="entete">
+    <div>
+      <h1 class="logo">Happy<span>PAL</span></h1>
+      <p class="tagline">Ma bibliothèque virtuelle · privée</p>
+    </div>
+    <a class="bouton" href="fiche.html">+ Nouvelle fiche</a>
+  </header>
+
+  <main>
+    <search>
+      <form class="search" id="recherche" role="search" action="recherche.html" method="get">
+        <div class="search__row">
+          <label class="visually-hidden" for="q">Rechercher un livre par titre ou auteur</label>
+          <input class="search__field" id="q" name="q" type="search" placeholder="Titre, auteur…" autocomplete="off">
+          <button class="search__submit" type="submit" aria-label="Lancer la recherche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+        </div>
+        <details class="avance" id="avance">
+          <summary>Recherche avancée</summary>
+          <div class="filtres">
+            <fieldset class="puces">
+              <legend>État</legend>
+              <div class="puces__liste">
+              <label class="puce"><input type="radio" name="etat" value="" checked><span>Tous</span></label>
+              <label class="puce"><input type="radio" name="etat" value="bibliotheque"><span>Bibliothèque</span></label>
+              <label class="puce"><input type="radio" name="etat" value="pal"><span>PAL</span></label>
+              <label class="puce"><input type="radio" name="etat" value="wishlist"><span>Wish list</span></label>
+              </div>
+            </fieldset>
+            <label class="champ">Type de livre
+              <select name="type" id="type"><option value="">Tous</option></select>
+            </label>
+          </div>
+        </details>
+      </form>
+    </search>
+
+    <nav class="collections" aria-labelledby="collections-title">
+      <h2 class="collections__title" id="collections-title">Mes étagères</h2>
+      <p id="etat" role="status"></p>
+      <ul class="collections__list">
+        <li><a class="tile tile--lib" href="recherche.html?etat=bibliotheque"><span class="tile__emoji" aria-hidden="true">📖</span><span class="tile__name">Biblio&shy;thèque</span><span class="tile__meta">Lus <span class="tile__count">0</span></span></a></li>
+        <li><a class="tile tile--pal" href="recherche.html?etat=pal"><span class="tile__emoji" aria-hidden="true">📚</span><span class="tile__name">PAL</span><span class="tile__meta">À lire <span class="tile__count">0</span></span></a></li>
+        <li><a class="tile tile--wish" href="recherche.html?etat=wishlist"><span class="tile__emoji" aria-hidden="true">🧺</span><span class="tile__name">Wish list</span><span class="tile__meta">À acheter <span class="tile__count">0</span></span></a></li>
+      </ul>
+    </nav>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
