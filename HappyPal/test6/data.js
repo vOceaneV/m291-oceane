@@ -15,7 +15,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Inès Leia",
     "etat": "bibliotheque",
     "type": "new romance",
-    "couverture": "imag/es/promets-moi-de-vivre.jpg",
+    "couverture": "img/promets-moi-de-vivre.jpg",
     "resume": "Anastasia a perdu l’envie de sourire. Sa sœur jumelle, Ellie, vient de décéder des suites d’une maladie, et rien ne pourrait consoler le chagrin immense qui étreint son cœur. Elle en est persuadée, aucune lumière ne l’attend au bout du tunnel. Mais Ana a fait une promesse qu’elle se doit de tenir coûte que coûte : elle accomplira chacune des missions que sa sœur a inscrites sur sa Bucket List, dans l’espoir qu’elle retrouve le goût de vivre. Et la première, « danser dans un bar », lui a déjà donné du fil à retordre. Alors qu’elle s’abandonnait à la musique, les mains d’un inconnu posées sur ses hanches l’ont bercée de douceur… Depuis cet instant, ce dernier remet en question toutes ses certitudes. Alex est un sportif apprécié de tous, entouré d’une bande d’amis soudés. Il n’a aucune idée des tourments qui hantent Ana. Alors pourquoi se sent-elle aussi vivante sous son regard incandescent ? Et surtout, est-elle prête à le laisser réécrire la fin de son histoire ?"
   },
   {
@@ -24,7 +24,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Inès Leia",
     "etat": "pal",
     "type": "new romance",
-    "couverture": "img/promets-moi-d-aimer.jpg",
+    "couverture": "img/promets-moi-daimer.jpg",
     "resume": "Willow est fêtarde, insouciante, peut-être frivole pour les mauvaises langues. Mais qui sait réellement quelles blessures elle cache derrière son sourire ? Elle s’est sentie si abandonnée, enfant, qu’elle a ensuite décidé de ne vivre que pour elle et son bon plaisir. Pas d’attaches, et surtout pas de romance, l’idée d’aimer à nouveau et d’être brisée la terrifie. Pourtant quelqu’un semble tout savoir d’elle : Jayden, l’un de ses plus proches amis et sans doute le plus attentif, le plus tendre… et le plus respectueux de sa précieuse liberté ainsi que de son désir de célibat. À trop regarder en arrière, Willow ne risque-t-elle pas de passer à côté de sa plus belle histoire d’amour ?"
   },
   {
@@ -51,7 +51,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Ho",
     "etat": "bibliotheque",
     "type": "manga",
-    "couverture": "images/le-voyage-d-ours-lune.jpg",
+    "couverture": "img/le-voyage-dours-lune.jpg",
     "resume": "Un ours solitaire, séparé de sa famille depuis l'enfance, voit son quotidien changer quand une corneille venue de la ville se pose près de lui : ensemble, ils partent pour un voyage à travers la nature japonaise."
   },
   {
@@ -60,7 +60,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Bomhat",
     "etat": "bibliotheque",
     "type": "manga",
-    "couverture": "img/kingdom-of-quartz-1.jpg",
+    "couverture": "img/kingdom-of-quartz-tome-1.jpg",
     "resume": "Dans le royaume de Quartz, Blue, orpheline rejetée à cause de ses ailes noires, rêve de rejoindre les Anges, ces guerriers qui protègent la population des Démons. Face à l'horreur, un pouvoir inquiétant s'éveille en elle."
   },
   {
@@ -69,7 +69,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Bomhat",
     "etat": "bibliotheque",
     "type": "manga",
-    "couverture": "img/kingdom-of-quartz-2.jpg",
+    "couverture": "img/kingdom-of-quartz-tome-2.jpg",
     "resume": "Suite des aventures de Blue, l'orpheline aux ailes noires qui veut devenir Ange dans le royaume de Quartz."
   },
   {
@@ -87,7 +87,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "img/heartstopper-1.jpg",
+    "couverture": "img/heartstopper-tome-1.jpg",
     "resume": "Charlie et Nick, deux lycéens que tout semble séparer, se retrouvent côte à côte en classe : leur amitié devient peu à peu bien plus que ça."
   },
   {
@@ -96,7 +96,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "img/heartstopper-2.jpg",
+    "couverture": "img/heartstopper-tome-2.jpg",
     "resume": "Charlie et Nick vivent leur histoire naissante, pendant que Nick s'interroge sur lui-même et sur ce qu'il veut dire à son entourage."
   },
   {
@@ -105,7 +105,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "img/heartstopper-3.jpg",
+    "couverture": "img/heartstopper-tome-3.jpg",
     "resume": "Charlie, Nick et leur bande d'amis partent en voyage scolaire à Paris."
   },
   {
@@ -114,7 +114,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "images/heartstopper-4.jpg",
+    "couverture": "img/heartstopper-tome-4.jpg",
     "resume": "On retrouve Charlie et Nick, deux lycéens anglais dont l'histoire se poursuit."
   },
   {
@@ -123,7 +123,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "images/heartstopper-5.jpg",
+    "couverture": "img/heartstopper-tome-5.jpg",
     "resume": "On retrouve Charlie et Nick, deux lycéens anglais dont l'histoire se poursuit."
   },
   {
@@ -132,7 +132,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Alice Oseman",
     "etat": "bibliotheque",
     "type": "bande dessinée",
-    "couverture": "images/heartstopper-6.jpg",
+    "couverture": "img/heartstopper-tome-6.jpg",
     "resume": "On retrouve Charlie et Nick, deux lycéens anglais dont l'histoire se poursuit."
   },
   {
@@ -141,7 +141,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Ena Fitzbel",
     "etat": "pal",
     "type": "romance",
-    "couverture": "images/le-bretzel-perdu-de-noel.jpg",
+    "couverture": "img/le-bretzel-perdu-de-noel.jpg",
     "resume": "Comédie de Noël cosy d'Ena Fitzbel, dans l'ambiance de ses histoires imprégnées de bretzels."
   },
   {
@@ -150,7 +150,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Bomhat",
     "etat": "pal",
     "type": "manga",
-    "couverture": "images/kingdom-of-quartz-3.jpg",
+    "couverture": "img/kingdom-of-quartz-tome-3.jpg",
     "resume": "Blue a rejoint l'Académie d'Hélios, où l'on forme les Anges, avec un seul rêve : devenir Archange."
   },
   {
@@ -159,7 +159,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Idonaka",
     "etat": "pal",
     "type": "manga",
-    "couverture": "images/le-garcon-et-le-dragon.jpg",
+    "couverture": "img/le-garcon-et-le-dragon.jpg",
     "resume": "Shitarô, un collégien qui a tout oublié, se réveille sur un banc près d'un sanctuaire et y rencontre un dragon qui attend sa fiancée depuis des siècles."
   },
   {
@@ -168,7 +168,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Marzia Myers",
     "etat": "pal",
     "type": "new romance",
-    "couverture": "images/attracted.jpg",
+    "couverture": "img/attracted.jpg",
     "resume": "Elle veut repartir de zéro malgré son passé, mais Jayden Ace Evans, son opposé, la met hors d'elle. Entre silences tendus et confrontations, leurs fêlures pourraient les rapprocher ou les faire chuter."
   },
   {
@@ -177,7 +177,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Marzia Myers",
     "etat": "pal",
     "type": "new romance",
-    "couverture": "images/saved.jpg",
+    "couverture": "img/saved.jpg",
     "resume": "Spin-off d'Attracted. Esteos s'apprête à quitter Jacksonville pour rejoindre l'équipe de football de Dallas, quand une rencontre vient ajouter du mystère à sa vie parfaite."
   },
   {
@@ -186,7 +186,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Livia L. Hohota",
     "etat": "pal",
     "type": "romance",
-    "couverture": "images/notre-plus-belle-obscurite.jpg",
+    "couverture": "img/notre-plus-belle-obscurite.jpg",
     "resume": "À dix-sept ans, Elaïa porte le poids d'un passé qui a tout ravagé. Elle croise un jeune homme au sourire qui cache un terrible secret."
   },
   {
@@ -195,7 +195,7 @@ window.DONNEES_SECOURS = [
     "auteur": "J. K. Fournier",
     "etat": "pal",
     "type": "romance",
-    "couverture": "images/alice-noel.jpg",
+    "couverture": "img/alice-et-noel.jpg",
     "resume": "Résumé à compléter."
   },
   {
@@ -204,7 +204,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Mazey Eddings",
     "etat": "pal",
     "type": "romance",
-    "couverture": "images/la-theorie-des-couleurs.jpg",
+    "couverture": "img/la-theorie-des-couleurs.jpg",
     "resume": "Tilly veut changer de vie et accepte un stage dans la start-up de sa sœur, en Europe."
   },
   {
@@ -213,7 +213,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Bomhat",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/kingdom-of-quartz-4.jpg",
+    "couverture": "img/kingdom-of-quartz-tome-4.jpg",
     "resume": "Blue est une orpheline aux ailes noires, rejetée par les siens, qui rêve de devenir un Ange pour protéger le royaume de Quartz contre les Démons."
   },
   {
@@ -222,7 +222,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Bomhat",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/kingdom-of-quartz-5.jpg",
+    "couverture": "img/kingdom-of-quartz-tome-5.webp",
     "resume": "Dernier tome de la série, qui compte cinq volumes : l'histoire de Blue, l'orpheline aux ailes noires, touche à sa fin."
   },
   {
@@ -231,7 +231,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Tomo Taketomi",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/le-chateau-solitaire-dans-le-miroir-1.jpg",
+    "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-1.jpg",
     "resume": "Adaptation en manga du roman de Mizuki Tsujimura. Kokoro, collégienne qui n'ose plus aller en classe, voit son miroir s'illuminer et y entre : elle découvre un château où six autres jeunes ont aussi accès, avec pour mission de trouver une clé qui exauce un vœu."
   },
   {
@@ -240,7 +240,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Tomo Taketomi",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/le-chateau-solitaire-dans-le-miroir-2.jpg",
+    "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-2.jpg",
     "resume": "Tome 2 de l'adaptation en manga du roman de Mizuki Tsujimura."
   },
   {
@@ -249,7 +249,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Tomo Taketomi",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/le-chateau-solitaire-dans-le-miroir-3.jpg",
+    "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-3.jpg",
     "resume": "Tome 3 de l'adaptation en manga du roman de Mizuki Tsujimura."
   },
   {
@@ -258,7 +258,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Tomo Taketomi",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/le-chateau-solitaire-dans-le-miroir-4.jpg",
+    "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-4.jpg",
     "resume": "Tome 4 de l'adaptation en manga du roman de Mizuki Tsujimura."
   },
   {
@@ -267,7 +267,7 @@ window.DONNEES_SECOURS = [
     "auteur": "Tomo Taketomi",
     "etat": "wishlist",
     "type": "manga",
-    "couverture": "images/le-chateau-solitaire-dans-le-miroir-5.jpg",
+    "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-5.jpg",
     "resume": "Tome 5 de l'adaptation en manga du roman de Mizuki Tsujimura."
   }
 ];
