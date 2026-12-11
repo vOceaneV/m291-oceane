@@ -1,5 +1,4 @@
-// Copie de data.json pour l'ouverture par double-clic (file://). À régénérer si data.json change.
-window.DONNEES_SECOURS = [
+[
   {
     "id": 1,
     "titre": "La Parole des étoiles",
@@ -270,4 +269,4 @@ window.DONNEES_SECOURS = [
     "couverture": "img/le-chateau-solitaire-dans-le-miroir-tome-5.jpg",
     "resume": "Tome 5 de l'adaptation en manga du roman de Mizuki Tsujimura."
   }
-];
+]
